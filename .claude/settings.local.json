@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/lincoln/workspace/lincoln/**)",
+      "Bash(rm -rf .qianqian_tmp)",
+      "Bash(npx --yes create-next-app@latest .qianqian_tmp --ts --tailwind --app --src-dir --import-alias \"@/*\" --use-pnpm --no-eslint --turbopack --yes)",
+      "Bash(rm -rf qianqian_tmp)",
+      "Bash(npx --yes create-next-app@latest qianqian_tmp --ts --tailwind --app --src-dir --import-alias \"@/*\" --use-pnpm --no-eslint --turbopack --yes)",
+      "Bash(rm -rf /Users/lincoln/workspace/lincoln/qianqian_tmp)",
+      "Bash(rm -f /Users/lincoln/workspace/lincoln/qianqian/AGENTS.md /Users/lincoln/workspace/lincoln/qianqian/CLAUDE.md)",
+      "Bash(pnpm install *)"
+    ]
+  }
+}
